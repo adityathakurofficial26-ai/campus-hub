@@ -2,6 +2,60 @@
 
 A local-first campus service for reporting misplaced belongings, verifying ownership privately, and recording successful reunions. Built with Python, Flask, Jinja2, vanilla JavaScript, Bootstrap 5 (vendored locally), Flask-SQLAlchemy and SQLite. No Node build, cloud account or hosted frontend dependencies.
 
+
+## Open Campus Hub — start here
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/keyisthelock/campus-lost-found?quickstart=1)
+
+**Share this link with your friend:** https://codespaces.new/keyisthelock/campus-lost-found?quickstart=1
+
+### Option A: run in your browser (no local Python installation)
+
+1. Sign in to GitHub, open the link above, then create or resume a codespace. Wait for the browser editor to finish loading.
+2. Open **Terminal → New Terminal** and run:
+
+   ```bash
+   python3 run_demo.py
+   ```
+
+3. Wait until the terminal says the Flask server is running. In **Ports**, find **5000** and select **Open in Browser** (the globe icon), or accept the **Open in Browser** notification.
+4. Keep port visibility **Private**. This is your own development demo, with its own database. Keep the terminal/codespace running while using the app, then stop the codespace when finished.
+
+Codespaces needs a GitHub account and available Codespaces quota. It is a development workspace, not an always-on public website. Do not enable paid usage just for this demo. If you cannot create a codespace, use Option B.
+
+### Option B: run on your own computer
+
+1. Install **Python 3.10 or newer** from [python.org](https://www.python.org/downloads/). On Windows enable **Add python.exe to PATH** during installation.
+2. On this repository select **Code → Download ZIP**, then **extract the ZIP**. Do not run it from inside the compressed folder.
+3. Open a terminal **inside the extracted folder containing `app.py` and `run_demo.py`**.
+4. On Windows run:
+
+   ```powershell
+   py -3 run_demo.py
+   ```
+
+   If `py` is unavailable, use `python run_demo.py`. On macOS/Linux use `python3 run_demo.py`.
+5. The launcher creates a virtual environment, installs missing dependencies, creates a local secret, seeds fictional reports and starts the app. First launch requires internet for dependencies. Open **http://127.0.0.1:5000** on that same computer. Keep the terminal open.
+
+No campus account is required for the default local demo. Use **Try staff workspace** to test staff features; **Switch to student** returns to your student view. Azure credentials are optional.
+
+### If it will not open
+
+| Problem | Fix |
+| --- | --- |
+| `python` / `py` not found | Install Python, enable PATH, close and reopen the terminal. |
+| `run_demo.py` not found | Extract the ZIP and open the terminal in the folder containing that file. |
+| `No module named flask` | Use the launcher above instead of running `app.py` with a different Python environment. |
+| Port 5000 already in use | Run `py -3 run_demo.py --port 5001` (or `python3 run_demo.py --port 5001`) and open the matching port. |
+| Browser says connection refused | Keep the server terminal running and check it for errors; a GitHub repository page does not start Flask. |
+| Codespaces editor opens but not the app | Run the launcher, then open port 5000 from the Ports tab. |
+| Friend cannot open your `127.0.0.1` link | That address means their own computer. They must run their own copy or codespace. It is not a public share link. |
+| Azure buttons unavailable | Core features work without Azure. Install the optional Blob SDK only if you want real Azure operations. |
+
+**Hosting distinction:** the public GitHub repository shares the source code. GitHub Pages cannot run this Python/Flask server. A permanent app URL requires a Python hosting service. The Codespaces link above provides a GitHub-based way to run the real app without installing Python locally.
+
+References: [GitHub Codespaces quick links](https://docs.github.com/en/codespaces/setting-up-your-project-for-codespaces/setting-up-your-repository/facilitating-quick-creation-and-resumption-of-codespaces), [GitHub Pages limitations](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site).
+
 ## No-signup demonstration
 
 Local demo mode is enabled by default (`DEMO_MODE=true`). Open the app and you are automatically given a fictional student workspace; no registration or password is required. Use **Try staff workspace** in the banner to review claims, approve them and record handovers. **Switch to student** restores your original reporting history. Demo identities persist in that browser session. Use the seeded found reports to submit student claims, then switch to staff to review them. For an empty database, report a found item in a second browser session and claim it in the first.
@@ -147,6 +201,7 @@ MVP boundaries: no email verification, password reset, MFA, login throttling, ma
 **DP-900:** structured transactional relational data versus unstructured blob photographs, OLTP application queries versus grouped descriptive analytics, local SQLite versus managed Azure SQL, and the distinction between storage and database services.
 
 **Cloud security:** least privilege, time-bound delegated credentials, secret minimization, HTTPS, private containers, destination validation, server-side configuration, defense in depth and retaining local availability when cloud services fail. This project demonstrates concepts; it does not constitute certification or a hardened production service.
+
 
 
 
