@@ -5,9 +5,9 @@ A local-first campus service for reporting misplaced belongings, verifying owner
 
 ## Open Campus Hub — start here
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/keyisthelock/campus-lost-found?quickstart=1)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/adityathakurofficial26-ai/campus-hub?quickstart=1)
 
-**Share this link with your friend:** https://codespaces.new/keyisthelock/campus-lost-found?quickstart=1
+**Share this link with your friend:** https://codespaces.new/adityathakurofficial26-ai/campus-hub?quickstart=1
 
 ### Option A: run in your browser (no local Python installation)
 
@@ -201,6 +201,8 @@ MVP boundaries: no email verification, password reset, MFA, login throttling, ma
 **DP-900:** structured transactional relational data versus unstructured blob photographs, OLTP application queries versus grouped descriptive analytics, local SQLite versus managed Azure SQL, and the distinction between storage and database services.
 
 **Cloud security:** least privilege, time-bound delegated credentials, secret minimization, HTTPS, private containers, destination validation, server-side configuration, defense in depth and retaining local availability when cloud services fail. This project demonstrates concepts; it does not constitute certification or a hardened production service.
+
+
 
 
 
